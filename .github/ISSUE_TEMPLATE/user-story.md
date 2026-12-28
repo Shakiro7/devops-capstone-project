@@ -1,3 +1,8 @@
+---
+name: user story
+about: create new user story
+---
+
 **As a** [role]  
 **I need** [function]  
 **So that** [benefit]  
